@@ -1,0 +1,1 @@
+[documentation/wiki/pinout_V0.1.4_Connector_top_side.html](https://raw.githubusercontent.com/oelprinz-org/BlitzboxBL49sp/master/documentation/wiki/pinout_V0.1.4_Connector_top_side.html)
